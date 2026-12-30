@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "9.2.0",
-  "title": "208 OS v9.2.0 — Carte 3D style Apple Maps, LEDs contraste intelligent, clés API obfusquées & Mode Tunnel",
-  "notes": "Carte 3D style Apple Maps DCE (palettes Nuit/Jour contrastées, séparation voies autoroute pointillée GPU, bâtiments 3D dégradés + couleurs OSM, péages € réels, flèche directionnelle blanche sur l'itinéraire, pilules bleues Sortie autoroute et cartouches routiers A/N/D/E français), LEDs intelligentes (16 presets + spectre 360° + flash/excès radar en Bleu Électrique si LEDs déjà rouge/orange), obfuscation XOR des 4 clés API (0 clé API en clair dans les APKs), mode sombre automatique en tunnel/parking souterrain, ergonomie 1280×720 optimisée (aperçu itinéraire plein écran), purge 100 % Clio et 0 warning sur les 3 flavors.",
-  "phoneApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.2.0-phone.apk",
-  "headunitApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.2.0-headunit.apk",
-  "companionApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.2.0-phone.apk",
-  "releasePageUrl": "https://github.com/Theo-vl/208os-releases/releases/tag/v9.2.0"
+  "versionCode": 19,
+  "versionName": "9.3.0",
+  "title": "208 OS v9.3.0 — Avatar 3D Peugeot 208, Carte Jour & Satellite 20 cm corrigés, Karaoké & ergonomie 1280×720",
+  "notes": "Avatar 3D réaliste de ta Peugeot 208 grise avec feux griffes rouges sur la carte, centrage automatique du véhicule entre le dock gauche et la colonne widgets droite, carte Jour refaite sur CARTO Voyager en couleurs Apple Maps (0 transparence ni taches noires sur la 3D), vue Satellite IGN 20 cm/px + Esri en JSON natif (fini l'écran noir), changement Sombre/Clair/Satellite en 1 seul appui, zones radars adaptées à la vitesse (90 m en ville -> 500 m sur autoroute), widget Karaoké/Paroles synchronisées animé à la place du stationnement, sortie du mode Veille au simple appui partout, grille 2x8 non coupée pour les 16 couleurs LEDs dans Ma 208, et correction des faux libellés A19 gratuite + durées 1 h 39.",
+  "phoneApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.3.0-phone.apk",
+  "headunitApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.3.0-headunit.apk",
+  "companionApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.3.0-phone.apk",
+  "releasePageUrl": "https://github.com/Theo-vl/208os-releases/releases/tag/v9.3.0"
 }
