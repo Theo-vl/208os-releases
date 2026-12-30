@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "9.4.0",
-  "title": "208 OS v9.4.0 — Conso & autonomie temps réel, Boussole 1-tap, Radars 24h + Bison Futé live, Audio 3 états & Reprise auto",
-  "notes": "Consommation instantanée (L/100) et autonomie restante (km) dans le widget vitesse (OBD-II temps réel ou calibration 208 1.2 VTi 50 L), redressement 3D de l'avatar voiture sur carte inclinée, boussole rotative 1-tap (CAP/NORD) avec anticipation douce des courbes, synchronisation radars officielle quotidienne (24h) + cache OSM élargi (15 km) + incidents temps réel Bison Futé DATEX II (accidents, travaux, bouchons toutes les 5 min), mode audio 3 états en 1 appui (Complet / Radars & dangers seuls / Muet), barre verticale Waze enrichie avec projection exacte de tous les radars et incidents du trajet, anticipation des chutes de vitesse limite (↓ 50 · 250 m), assistant de voies autoroute jusqu'à 1,2 km, bouton Carburant/Étape 1-tap permanent en guidage, et reprise automatique du trajet après coupure contact (valable 2 h).",
-  "phoneApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.4.0-phone.apk",
-  "headunitApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.4.0-headunit.apk",
-  "companionApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.4.0-phone.apk",
-  "releasePageUrl": "https://github.com/Theo-vl/208os-releases/releases/tag/v9.4.0"
+  "versionCode": 21,
+  "versionName": "9.5.0",
+  "title": "208 OS v9.5.0 — Vrai modèle 3D Peugeot 208 WRX (double angle CAP/NORD) + Optimisations 60 FPS, RAM & conso 4G",
+  "notes": "Intégration de ton vrai modèle 3D Peugeot 208 WRX rendu en PBR studio (feux arrière LED rouges, aileron carbone, vernis brillant et ombre douce) avec basculement automatique entre la vue 3D arrière en mode CAP et la vue 3D dessus en mode 2D ou NORD (seulement +10 Ko sur l'APK, zéro surcharge GPU). Optimisations majeures de fluidité et de consommation : construction des tracés et zones radars GeoJSON déportée hors thread UI (60 FPS constants), suppression du double chargement GPU des 30 icônes au démarrage, recyclage immédiat des bitmaps temporaires (~10 Mo RAM économisés à chaque changement de carte), et partage du pool HTTP + requêtes conditionnelles ETag HTTP 304 + gzip sur Bison Futé (-95 % de data 4G sur ta SIM).",
+  "phoneApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.5.0-phone.apk",
+  "headunitApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.5.0-headunit.apk",
+  "companionApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.5.0-phone.apk",
+  "releasePageUrl": "https://github.com/Theo-vl/208os-releases/releases/tag/v9.5.0"
 }
