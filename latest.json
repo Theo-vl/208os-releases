@@ -1,0 +1,10 @@
+{
+  "versionCode": 18,
+  "versionName": "9.2.0",
+  "title": "208 OS v9.2.0 — Carte 3D style Apple Maps, LEDs contraste intelligent, clés API obfusquées & Mode Tunnel",
+  "notes": "Carte 3D style Apple Maps DCE (palettes Nuit/Jour contrastées, séparation voies autoroute pointillée GPU, bâtiments 3D dégradés + couleurs OSM, péages € réels, flèche directionnelle blanche sur l'itinéraire, pilules bleues Sortie autoroute et cartouches routiers A/N/D/E français), LEDs intelligentes (16 presets + spectre 360° + flash/excès radar en Bleu Électrique si LEDs déjà rouge/orange), obfuscation XOR des 4 clés API (0 clé API en clair dans les APKs), mode sombre automatique en tunnel/parking souterrain, ergonomie 1280×720 optimisée (aperçu itinéraire plein écran), purge 100 % Clio et 0 warning sur les 3 flavors.",
+  "phoneApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.2.0-phone.apk",
+  "headunitApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.2.0-headunit.apk",
+  "companionApkUrl": "https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.2.0-phone.apk",
+  "releasePageUrl": "https://github.com/Theo-vl/208os-releases/releases/tag/v9.2.0"
+}
