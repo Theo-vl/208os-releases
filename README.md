@@ -1,8 +1,9 @@
-# 208 OS & 208 Link — Public OTA Releases
+# 208 OS & 208 Link — OTA Releases (Public)
 
-Dépôt public dédié uniquement aux mises à jour OTA (`latest.json`) et aux APK signés de **208 OS** et **208 Link** (aucun code source, 0 clé API en clair dans les APKs).
+Canal officiel de mises à jour en direct (OTA) pour **208 OS** (autoradio Android 10,1" Junsun & smartphone) et **208 Link** (compagnon Bluetooth).
 
-## Dernière version : v9.3.0
-- **Autoradio Junsun 10,1" (Peugeot 208)** : [208OS-v9.3.0-headunit.apk](https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.3.0-headunit.apk)
-- **Compagnon Bluetooth téléphone (3,7 Mo)** : [208Link-v9.3.0-phone.apk](https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208Link-v9.3.0-phone.apk)
-- **Téléphone (test)** : [208OS-v9.3.0-phone.apk](https://raw.githubusercontent.com/Theo-vl/208os-releases/main/208OS-v9.3.0-phone.apk)
+## Dernière version : `v9.4.0` (`versionCode = 20`)
+- **Autoradio 10,1" (Peugeot 208)** : `208OS-v9.4.0-headunit.apk`
+- **Smartphone Android (test/GPS)** : `208OS-v9.4.0-phone.apk`
+- **Compagnon Bluetooth (208 Link)** : `208Link-v9.4.0-phone.apk`
+- **Manifest OTA** : `latest.json`
